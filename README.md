@@ -11,7 +11,7 @@ See [this wikipedia page](https://en.wikipedia.org/wiki/Boids) or
 [Reynold's page](http://www.red3d.com/cwr/boids/) for detailed
 explanation of the experiment.
 
-[This simulation](http://jataka.hu/rics/boids) is based on <a href="https://github.com/skeeto/boids-js">Christopher Wellons' work</a>.
+[This simulation](http://jataka.hu/boids) is based on <a href="https://github.com/skeeto/boids-js">Christopher Wellons' work</a>.
 I have completely reused his algorithm for boids simulation.
 However it is interesting to know whether birds are about to converge
 in the sense that they form a large flock after a certain amount of time.
